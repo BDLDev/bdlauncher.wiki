@@ -29,4 +29,4 @@ BDL replaced SIGINT handler so that server will handle ctrl-c safely(use /stop c
 If server hangs,you can use pkill -9 `pgrep bedrock_server` to kill your server. 
 ```
 # Next
-see 2-config-guide.md
+see [2-config-guide.md](https://github.com/Sysca11/bdlauncher/wiki/Config)
