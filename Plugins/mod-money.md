@@ -1,4 +1,21 @@
 # money.so
+## English
+### Commands:
+`/money query` check your wallet  
+`/money query [player]` check others wallet   
+`/money pay [player] [money]` Transfer money to a player  
+
+## OP commands
+`/money set [player] [money]` Set a player's money  
+`/money add [player] [money]` Give players money  
+`/money rd [player] [money]` Deduct money Can be used with command_block  
+`/money paygui` Open the transfer interface  
+`/reload_money` reload config  
+
+config: config/money.json  
+init_money:Player initial money
+
+## 简体中文
 /money query 查钱  
 或/money query 玩家名  
 /money pay 玩家ID 钱数 玩家间转账(单次最大10000)  

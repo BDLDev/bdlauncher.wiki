@@ -1,4 +1,29 @@
 # tp.so  
+## English
+`/home add [name]` back to your home   
+`/home ls` view your homes  
+`/home go [name]` go home  
+`/warp add` add a warp(need OP)  
+`/warp ls` view all warps  
+`/warp [name]` go to a warp  
+
+> Player names can be vaguely matched,For example you need to transfer to abcde, you can just type ab.  
+
+`/tpa f [player]` Request a player teleport to your location  
+`/tpa t [name]` Ask a player to teleport you to him  
+`/tpa ac` accept teleport request  
+`/tpa de` refuse teleport request  
+`/suicide` kill yourself  
+
+GUI commands：  
+`/home gui` view all your homes  
+`/warp gui` view all warps  
+`/tpa gui` teleport you to a player  
+
+Config:   
+config/tp.json
+
+## 简体中文
 /home add 名字  
 /home ls 查看  
 /home go 名字 回家  
