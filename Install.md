@@ -14,9 +14,10 @@ cp -a ./bdlauncher/config .
 ```
 cd bdlauncher
 git pull
-cp -a ./bdlauncher/out/* ../mods  
-cp -a ./bdlauncher/mod.list ../mods
-cp -a ./bdlauncher/config ..  
+cd ..
+cp -a ./bdlauncher/out/* ./mods  
+cp -a ./bdlauncher/mod.list ./mods
+cp -a ./bdlauncher/config .  
 (in general,you might need to overwrite your configs,because new version uses a new format of config.)
 ```
 # Launch server
