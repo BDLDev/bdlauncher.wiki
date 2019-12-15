@@ -1,4 +1,5 @@
 # land.so
+[简体中文](#%e7%ae%80%e4%bd%93%e4%b8%ad%e6%96%87)
 ## English
 `/land a` Click on the box to choose a starting point  
 `/land b` Click another square to select another point  
@@ -27,20 +28,16 @@ config: land.json
 buy_price: Price per square
 
 ## 简体中文
-/land a 进入起点模式,点地选点  
-/land b 进入终点模式，点地选点  
-/land exit 退出选点模式  
-/land buy 选点之后买地  
-
-/land trust 人名 添加主人  
-
-/land trustgui GUI添加主人  
-
-/land untrust 人名 删除主人  
-/land sell 卖地（op可以强行卖）  
-/land query 查看当前领地主人  
-/land give 人名 转让权限  
-
+`/land a` 进入起点模式,点地选点  
+`/land b` 进入终点模式，点地选点  
+`/land exit` 退出选点模式  
+`/land buy` 选点之后买地  
+`/land trust [玩家ID]` 添加主人  
+`/land trustgui` GUI添加主人  
+`/land untrust [玩家ID]` 删除主人  
+`/land sell` 卖地（op可以强行卖）  
+`/land query` 查看当前领地主人  
+`/land give [玩家ID]` 转让权限  
 
 > 注意，只有land的第一个owner拥有trust,untrust,sell,perm的权限，trust后的主人只有领地的其他权限。
 可以通过land give 转让全部权限给别人
@@ -57,6 +54,6 @@ buy_price: Price per square
 6=可以睡觉，开箱子，攻击生物
 ```
 
-/reload_land 重载配置  
-配置文件 land.json  
-制定了领地每一块的价格  
+`/reload_land` 重载配置  
+配置文件: land.json  
+buy_price: 制定了领地每一块的价格  

@@ -1,4 +1,5 @@
 # tp.so  
+[简体中文](#%e7%ae%80%e4%bd%93%e4%b8%ad%e6%96%87)
 ## English
 `/home add [name]` back to your home   
 `/home ls` view your homes  
@@ -24,24 +25,21 @@ Config:
 config/tp.json
 
 ## 简体中文
-/home add 名字  
-/home ls 查看  
-/home go 名字 回家  
-/warp ls查看  
-/warp 地名  
-/warp add 添加点（op）  
-
-玩家名可以模糊匹配，例如AbCde 可以只输入ab  
-/tpa f 玩家名 让玩家传送到你  
-/tpa t 玩家名 你到玩家  
-
-/tpa ac 同意  
-/tpa de 拒绝  
-
-/suicide 自杀  
+`/home add [名字]` 添加一个家  
+`/home ls` 查看你所有的家  
+`/home go [名字]` 回家  
+`/warp ls` 查看所有warp点  
+`/warp [名字]` 传送到指定warp点  
+`/warp add [名字]` 添加点（op）  
+玩家ID可以模糊匹配，例如AbCde 可以只输入ab  
+`/tpa f [玩家ID]` 让玩家传送到你  
+`/tpa t [玩家ID]` 你到玩家  
+`/tpa ac` 同意  
+`/tpa de` 拒绝  
+`/suicide` 自杀  
 新版本GUI指令：  
-/home gui GUI回家  
-/warp gui GUI Warp  
-/tpa gui GUI传送  
-配置文件  
-config/tp.json
+`/home gui` GUI回家  
+`/warp gui` GUI Warp  
+`/tpa gui` GUI传送  
+
+配置文件: config/tp.json
