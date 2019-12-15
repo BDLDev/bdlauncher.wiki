@@ -5,7 +5,8 @@
 `/home del [name]` delete a home
 `/home ls` view your homes  
 `/home go [name]` go home  
-`/warp add` add a warp(need OP)  
+`/warp add [name]` add a warp(need OP)  
+`/warp del [name]` delete a warp(need OP)  
 `/warp ls` view all warps  
 `/warp [name]` go to a warp  
 
@@ -26,13 +27,14 @@ Config:
 config/tp.json
 
 ## 简体中文
-`/home add [名字]` 添加一个家
+`/home add [名字]` 添加一个家  
 `/home del [名字]` 删除一个家  
 `/home ls` 查看你所有的家  
 `/home go [名字]` 回家  
 `/warp ls` 查看所有warp点  
 `/warp [名字]` 传送到指定warp点  
-`/warp add [名字]` 添加点（op）  
+`/warp add [名字]` 添加点（需要OP）  
+`/warp del [名字]` 删除一个点（需要OP）  
 玩家ID可以模糊匹配，例如AbCde 可以只输入ab  
 `/tpa f [玩家ID]` 让玩家传送到你  
 `/tpa t [玩家ID]` 你到玩家  
