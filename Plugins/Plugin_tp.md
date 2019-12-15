@@ -1,7 +1,8 @@
 # tp.so  
 [简体中文](#%e7%ae%80%e4%bd%93%e4%b8%ad%e6%96%87)
 ## English
-`/home add [name]` back to your home   
+`/home add [name]` back to your home  
+`/home del [name]` delete a home
 `/home ls` view your homes  
 `/home go [name]` go home  
 `/warp add` add a warp(need OP)  
@@ -25,7 +26,8 @@ Config:
 config/tp.json
 
 ## 简体中文
-`/home add [名字]` 添加一个家  
+`/home add [名字]` 添加一个家
+`/home del [名字]` 删除一个家  
 `/home ls` 查看你所有的家  
 `/home go [名字]` 回家  
 `/warp ls` 查看所有warp点  
