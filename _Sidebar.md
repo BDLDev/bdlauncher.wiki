@@ -9,4 +9,5 @@
 - [/transfer: transfer.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_transfer)
 - [Kill reward: killbonus.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_killbonus)
 - [Inventory check: invcheck.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_invcheck)
-- [vars.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_vars)
+- [Command helper: cmdhelp.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cmdhelp)
+- [CDkey: cdk.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cdk)
