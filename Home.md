@@ -1,5 +1,5 @@
 # bdlauncher wiki
-Welcome to use bdlauncher.
+![](logo.png)
 ## Install it to BDS
 ```
 (In your server folder)
