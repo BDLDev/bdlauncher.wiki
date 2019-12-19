@@ -9,7 +9,7 @@ Multiple commands can be separated by using";", % name% represents the player ID
 for example: `"give %name% diamond 1","tell %name% success"` 
 1. random chain：  
 Begins with "!" And consists of multiple ordinary chains, each chain is separated by ";" each chain is executed with equal probability, and only one chain  
-for example: `"!give %name% diamond 1","tell %name% success";"give %name% dirt 1","tell %name% falied"`
+for example: `"!give %name% diamond 1","tell %name% success;give %name% dirt 1","tell %name% falied"`
 
 ## 简体中文
 ### 指令序列  
@@ -20,5 +20,5 @@ chain类型:
 例如: `"give %name% diamond 1","tell %name% success"`  
 2. 随机chain:   
 感叹号开头，由多个普通chain组成，每个chain用;分割，每个chain被执行概率相等，只会执行一个chain  
-例如: `"!give %name% diamond 1","tell %name% success";"give %name% dirt 1","tell %name% falied"`
+例如: `"!give %name% diamond 1","tell %name% success;give %name% dirt 1","tell %name% falied"`
 
