@@ -9,5 +9,3 @@ cp -a ./bdlauncher/mod.list ./mods
 cp -a ./bdlauncher/config .  
 ```
 See "[Install](https://github.com/Sysca11/bdlauncher/wiki/Install)" for more information
-## More plugins
-[VIP Plugin: TVIP](https://github.com/thirteenc13/tvip)

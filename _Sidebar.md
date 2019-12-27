@@ -8,6 +8,6 @@
 - [Server opti: opti.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_opti)
 - [/transfer: transfer.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_transfer)
 - [Kill reward: killbonus.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_killbonus)
-- [Inventory check: invcheck.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_invcheck)
+- [Anticheat: bear.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_bear)
 - [Command helper: cmdhelp.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cmdhelp)
 - [CDkey: cdk.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cdk)
