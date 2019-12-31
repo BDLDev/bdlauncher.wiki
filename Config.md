@@ -9,4 +9,10 @@ Now we can launch our server by `sh run.sh`,which outputs like this
 ...
 [MOD] start loading
 ```
+# 2.Adding mods.
+
+edit mods/mod.list  
+Notice that the mod.list must in a right order.
+It means land.so(requires money.so) must be placed after money.so
+
 Writing...
