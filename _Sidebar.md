@@ -1,7 +1,8 @@
 ## How to use:
 1. [Install](https://github.com/Sysca11/bdlauncher/wiki/Install)
 2. [Config](https://github.com/Sysca11/bdlauncher/wiki/Config)
-3. [TroubleShooting](https://github.com/Sysca11/bdlauncher/wiki/TroubleShooting)
+3. [Compile](https://github.com/Sysca11/bdlauncher/wiki/Compile)
+4. [TroubleShooting](https://github.com/Sysca11/bdlauncher/wiki/TroubleShooting)
 ## Plugins:
 - [Money: money.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_money)
 - [Land: land.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_land)
