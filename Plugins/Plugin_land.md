@@ -8,6 +8,7 @@
 `/land trust [player]` add guest  
 `/land trustgui` open interface to add guest  
 `/land untrust [name]` remove guest  
+`/land untrustgui` open interface to remove guest  
 `/land sell` sell land(OP can sell player's land)  
 `/land query` view master of this land  
 `/land give [name]` Give your land to others  
@@ -35,6 +36,7 @@ buy_price: Price per square
 `/land trust [玩家ID]` 添加主人  
 `/land trustgui` GUI添加主人  
 `/land untrust [玩家ID]` 删除主人  
+`/land untrustgui` 删除主人GUI  
 `/land sell` 卖地（op可以强行卖）  
 `/land query` 查看当前领地主人  
 `/land give [玩家ID]` 转让权限  
