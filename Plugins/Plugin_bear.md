@@ -8,6 +8,7 @@ OP commands:
 `/skick [name]` kick a player  
 `/bear_dbg` debug, tap the ground to display the ID of the handheld item  
 `/invcheck [name]` check player's inventory  
+`/mute [name] [second]` mute a player   
 When a player enters the server, his backpack information will be saved to the invdump folder.
 
 `/reload_bear` reload configuration  
@@ -23,7 +24,7 @@ OP命令:
 打开debug开关，点地显示手里物品id: `/bear_dbg`  
 检查玩家的背包: `/invcheck [玩家]`  
 玩家进服自动保存背包到invdump文件夹
-
+禁言玩家：`/mute 玩家名 秒`   
 `/reload_bear` 重载配置  
 配置文件: bear.json  
 ```
@@ -33,5 +34,7 @@ OP命令:
 "FSpwanExp": true,  #限制客户端经验生成（会导致无法磨石得经验等）  
 "LogChest":true, #箱子日志  
 "banitems": [11], #禁止使用物品，逗号分割，填物品id  
- "warnitems": [12]} #记录使用物品，逗号分割，填物品id  
+ "warnitems": [12],#记录使用物品，逗号分割，填物品id  
+"MAX_CHAT_LEN":50 #最大聊天长度   
+} 
 ```
