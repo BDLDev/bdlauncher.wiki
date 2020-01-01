@@ -1,5 +1,4 @@
 # map.so
-This plugin is no longer available!
 ## 简体中文
 ```
 /map filename
