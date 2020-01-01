@@ -7,5 +7,6 @@ mkdir mods
 cp -a ./bdlauncher/out/* ./mods  
 cp -a ./bdlauncher/mod.list ./mods  
 cp -a ./bdlauncher/config .  
+cp ./bdlauncher/run.sh .   
 ```
 See "[Install](https://github.com/Sysca11/bdlauncher/wiki/Install)" for more information
