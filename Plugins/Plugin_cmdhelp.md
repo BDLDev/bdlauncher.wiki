@@ -7,7 +7,8 @@ Translate this document into English later :D
 例如 /runas steve "money query"  
 `/sched <时间秒:int> <玩家名> <cmdchain>` 延迟执行一个命令  
 例如 /sched 5 Steve "say $name$ 114514"  
-
+`/joinmsg [玩家名] [进服消息]` 自定义进服消息   
+`/bc 消息`广播消息   
 配置文件: cmd.json
 ```
 [
