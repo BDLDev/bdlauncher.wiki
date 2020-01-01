@@ -1,6 +1,7 @@
 ## How to use:
 1. [Install](https://github.com/Sysca11/bdlauncher/wiki/Install)
 2. [Config](https://github.com/Sysca11/bdlauncher/wiki/Config)
+3. [TroubleShooting](https://github.com/Sysca11/bdlauncher/wiki/TroubleShooting)
 ## Plugins:
 - [Money: money.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_money)
 - [Land: land.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_land)
@@ -11,3 +12,5 @@
 - [Anticheat: bear.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_bear)
 - [Command helper: cmdhelp.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cmdhelp)
 - [CDkey: cdk.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cdk)
+- [Custom player name: custname.so](https://github.com/Sysca11/bdlauncher/wiki/plug_custname)
+- [Custom Map: map.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_map)
