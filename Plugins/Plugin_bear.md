@@ -23,7 +23,7 @@ OP命令:
 以GUI的方式打开ban: `/bangui`  
 打开debug开关，点地显示手里物品id: `/bear_dbg`  
 检查玩家的背包: `/invcheck [玩家]`  
-玩家进服自动保存背包到invdump文件夹
+玩家进服自动保存背包到invdump文件夹   
 禁言玩家：`/mute 玩家名 秒`   
 `/reload_bear` 重载配置  
 配置文件: bear.json  
