@@ -1,12 +1,3 @@
 # bdlauncher wiki
-## Install it to BDS
-```
-(In your server folder)
-git clone https://github.com/sysca11/bdlauncher -b master --depth=1  
-mkdir mods  
-cp -a ./bdlauncher/out/* ./mods  
-cp -a ./bdlauncher/mod.list ./mods  
-cp -a ./bdlauncher/config .  
-cp ./bdlauncher/run.sh .   
-```
-See "[Install](https://github.com/Sysca11/bdlauncher/wiki/Install)" for more information
+Welcome to use bdlauncher.  
+This is a third-party mod loader for bedrock server.
