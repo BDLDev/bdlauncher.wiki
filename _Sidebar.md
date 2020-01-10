@@ -14,4 +14,4 @@
 - [Command helper: cmdhelp.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cmdhelp)
 - [CDkey: cdk.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_cdk)
 - [Custom player name: custname.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_custname)
-- [Custom Map: map.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_map)
+- [Custom map: map.so](https://github.com/Sysca11/bdlauncher/wiki/Plugin_map)
